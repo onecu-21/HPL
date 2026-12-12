@@ -4,6 +4,7 @@
   <a href="https://ko.wikipedia.org/wiki/%EC%95%A4%EB%94%94_%EA%B7%B8%EB%A1%9C%EB%B8%8C#/media/%ED%8C%8C%EC%9D%BC:Andrew_Grove.jpg"><img src="Andrew_Grove.jpeg" alt="Andrew Grove" height="220"></a>
 </p>
 <p align="center"><b>This project is licensed under the <a href="LICENSE">Holy Public License</a>.</b></p>
+<p align="center">English · <a href="README.ko-KR.md">한국어</a></p>
 
 ---
 
